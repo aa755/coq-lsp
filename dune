@@ -1,3 +1,4 @@
 (vendored_dirs vendor)
-
-(env (dev (flags :standard -warn-error -3)))
+(env
+ (_
+  (flags (:standard -w -3))))
